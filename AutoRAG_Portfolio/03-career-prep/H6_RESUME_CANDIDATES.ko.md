@@ -1,6 +1,6 @@
 # AutoRAG 이력서 문장 · 지원 직무별로 고르기
 
-> 비공개 채용 준비용 재작성본 · 제공 미승인
+> 면접 준비용 참고 자료
 
 실제 사용 기술은 TypeScript, MinSync, BM25, Vitest, Windows, Git입니다. 아래에서 Python/FastAPI는 지원 직무를 뜻합니다.
 
